@@ -28,25 +28,25 @@ import {
   INITIAL_ACADEMIC_YEARS,
   INITIAL_ADMINS,
   INITIAL_ACTIVITY_LOG,
-} from './data/initialData';
-import { Sidebar } from './components/Navigation';
-import { Header } from './components/Header';
-import { DashboardPage } from './pages/Dashboard';
-import { StudentsPage } from './pages/Students';
-import { TeachersPage } from './pages/Teachers';
-import { ClassesPage } from './pages/Classes';
-import { SubjectsPage } from './pages/Subjects';
-import { AttendancePage } from './pages/Attendance';
-import { GradesPage } from './pages/Grades';
-import { FeesPage } from './pages/Fees';
-import { AcademicYearsPage } from './pages/AcademicYears';
-import { TimetablePage } from './pages/Timetable';
-import { AnnouncementsPage } from './pages/Announcements';
-import { ReportsPage } from './pages/Reports';
-import { AdminsPage } from './pages/Admins';
-import { GradingScalePage } from './pages/GradingScale';
-import { LoginPage } from './pages/Login';
-import { ProfilePage } from './pages/Profile';
+} from './initialData';
+import { Sidebar } from './Navigation';
+import { Header } from './Header';
+import { DashboardPage } from './Dashboard';
+import { StudentsPage } from './Students';
+import { TeachersPage } from './Teachers';
+import { ClassesPage } from './Classes';
+import { SubjectsPage } from './Subjects';
+import { AttendancePage } from './Attendance';
+import { GradesPage } from './Grades';
+import { FeesPage } from './Fees';
+import { AcademicYearsPage } from './AcademicYears';
+import { TimetablePage } from './Timetable';
+import { AnnouncementsPage } from './Announcements';
+import { ReportsPage } from './Reports';
+import { AdminsPage } from './Admins';
+import { GradingScalePage } from './GradingScale';
+import { LoginPage } from './Login';
+import { ProfilePage } from './Profile';
 
 function getStoredData<T>(key: string, fallback: T): T {
   try {
